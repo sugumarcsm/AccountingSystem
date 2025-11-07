@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj": {}
+    "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj": {}
   },
   "projects": {
-    "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj": {
+    "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
+        "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
         "projectName": "Accounting.Core",
-        "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
+        "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\obj\\",
+        "outputPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

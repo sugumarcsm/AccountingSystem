@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\AnonymsLamda\\AccountingSystem\\Accounting.API\\Accounting.API.csproj": {}
+    "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Accounting.API.csproj": {}
   },
   "projects": {
-    "E:\\AnonymsLamda\\AccountingSystem\\Accounting.API\\Accounting.API.csproj": {
+    "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Accounting.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.API\\Accounting.API.csproj",
+        "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Accounting.API.csproj",
         "projectName": "Accounting.API",
-        "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.API\\Accounting.API.csproj",
+        "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Accounting.API.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.API\\obj\\",
+        "outputPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,14 +33,14 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj": {
-                "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj"
+              "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj": {
+                "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj"
               },
-              "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj": {
-                "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj"
+              "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj": {
+                "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj"
               },
-              "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj": {
-                "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj"
+              "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj": {
+                "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj"
               }
             }
           }
@@ -64,6 +64,26 @@
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[9.0.4, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
@@ -105,14 +125,14 @@
         }
       }
     },
-    "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj": {
+    "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
+        "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
         "projectName": "Accounting.Core",
-        "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
+        "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\obj\\",
+        "outputPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -171,14 +191,14 @@
         }
       }
     },
-    "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj": {
+    "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
+        "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
         "projectName": "Accounting.Infrastructure",
-        "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
+        "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Infrastructure\\obj\\",
+        "outputPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -200,11 +220,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj": {
-                "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj"
+              "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj": {
+                "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj"
               },
-              "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj": {
-                "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj"
+              "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj": {
+                "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj"
               }
             }
           }
@@ -224,6 +244,28 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -244,14 +286,14 @@
         }
       }
     },
-    "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj": {
+    "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj",
+        "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj",
         "projectName": "Accounting.Shared",
-        "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj",
+        "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Shared\\obj\\",
+        "outputPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

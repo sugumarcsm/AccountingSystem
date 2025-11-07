@@ -9,3 +9,15 @@ E:\AnonymsLamda\AccountingSystem\Accounting.Core\obj\Debug\net9.0\Accounting.Cor
 E:\AnonymsLamda\AccountingSystem\Accounting.Core\obj\Debug\net9.0\refint\Accounting.Core.dll
 E:\AnonymsLamda\AccountingSystem\Accounting.Core\obj\Debug\net9.0\Accounting.Core.pdb
 E:\AnonymsLamda\AccountingSystem\Accounting.Core\obj\Debug\net9.0\ref\Accounting.Core.dll
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\obj\Debug\net9.0\Accounting.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\obj\Debug\net9.0\Accounting.Core.AssemblyInfoInputs.cache
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\obj\Debug\net9.0\Accounting.Core.AssemblyInfo.cs
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\obj\Debug\net9.0\Accounting.Core.csproj.CoreCompileInputs.cache
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\obj\Debug\net9.0\Accounting.Core.sourcelink.json
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\obj\Debug\net9.0\Accounting.Core.dll
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\obj\Debug\net9.0\refint\Accounting.Core.dll
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\obj\Debug\net9.0\Accounting.Core.pdb
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\bin\Debug\net9.0\Accounting.Core.deps.json
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\bin\Debug\net9.0\Accounting.Core.dll
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\bin\Debug\net9.0\Accounting.Core.pdb
+E:\AnonymsLamda\AccountingSystemAdit\AccountingSystem\Accounting.Core\obj\Debug\net9.0\ref\Accounting.Core.dll

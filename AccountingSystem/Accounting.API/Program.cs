@@ -1,7 +1,18 @@
+
+using Accounting.Infrastructure.Data;
+using Accounting.Infrastructure.Repositories.Implementations;
+using Accounting.Infrastructure.Repositories.Interfaces;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 // Add services to the container.
 builder.Services.AddControllers();
+
+builder.Services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepository<>));
+builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 
 // Add Swagger service
 builder.Services.AddEndpointsApiExplorer();

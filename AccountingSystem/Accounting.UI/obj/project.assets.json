@@ -1789,11 +1789,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.UI\\Accounting.UI.csproj",
+      "projectUniqueName": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.UI\\Accounting.UI.csproj",
       "projectName": "Accounting.UI",
-      "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.UI\\Accounting.UI.csproj",
+      "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.UI\\Accounting.UI.csproj",
       "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-      "outputPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.UI\\obj\\",
+      "outputPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.UI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1815,8 +1815,8 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj": {
-              "projectPath": "E:\\AnonymsLamda\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj"
+            "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj": {
+              "projectPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Shared\\Accounting.Shared.csproj"
             }
           }
         }

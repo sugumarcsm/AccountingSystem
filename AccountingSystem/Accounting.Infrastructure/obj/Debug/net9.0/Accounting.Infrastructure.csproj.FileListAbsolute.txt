@@ -1,0 +1,11 @@
+E:\AnonymsLamda\AccountingSystem\Accounting.Infrastructure\bin\Debug\net9.0\Accounting.Infrastructure.deps.json
+E:\AnonymsLamda\AccountingSystem\Accounting.Infrastructure\bin\Debug\net9.0\Accounting.Infrastructure.dll
+E:\AnonymsLamda\AccountingSystem\Accounting.Infrastructure\bin\Debug\net9.0\Accounting.Infrastructure.pdb
+E:\AnonymsLamda\AccountingSystem\Accounting.Infrastructure\obj\Debug\net9.0\Accounting.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\AnonymsLamda\AccountingSystem\Accounting.Infrastructure\obj\Debug\net9.0\Accounting.Infrastructure.AssemblyInfoInputs.cache
+E:\AnonymsLamda\AccountingSystem\Accounting.Infrastructure\obj\Debug\net9.0\Accounting.Infrastructure.AssemblyInfo.cs
+E:\AnonymsLamda\AccountingSystem\Accounting.Infrastructure\obj\Debug\net9.0\Accounting.Infrastructure.csproj.CoreCompileInputs.cache
+E:\AnonymsLamda\AccountingSystem\Accounting.Infrastructure\obj\Debug\net9.0\Accounting.Infrastructure.dll
+E:\AnonymsLamda\AccountingSystem\Accounting.Infrastructure\obj\Debug\net9.0\refint\Accounting.Infrastructure.dll
+E:\AnonymsLamda\AccountingSystem\Accounting.Infrastructure\obj\Debug\net9.0\Accounting.Infrastructure.pdb
+E:\AnonymsLamda\AccountingSystem\Accounting.Infrastructure\obj\Debug\net9.0\ref\Accounting.Infrastructure.dll

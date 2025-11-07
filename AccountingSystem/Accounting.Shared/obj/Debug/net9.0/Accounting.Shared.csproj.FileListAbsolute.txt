@@ -1,0 +1,11 @@
+E:\AnonymsLamda\AccountingSystem\Accounting.Shared\bin\Debug\net9.0\Accounting.Shared.deps.json
+E:\AnonymsLamda\AccountingSystem\Accounting.Shared\bin\Debug\net9.0\Accounting.Shared.dll
+E:\AnonymsLamda\AccountingSystem\Accounting.Shared\bin\Debug\net9.0\Accounting.Shared.pdb
+E:\AnonymsLamda\AccountingSystem\Accounting.Shared\obj\Debug\net9.0\Accounting.Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\AnonymsLamda\AccountingSystem\Accounting.Shared\obj\Debug\net9.0\Accounting.Shared.AssemblyInfoInputs.cache
+E:\AnonymsLamda\AccountingSystem\Accounting.Shared\obj\Debug\net9.0\Accounting.Shared.AssemblyInfo.cs
+E:\AnonymsLamda\AccountingSystem\Accounting.Shared\obj\Debug\net9.0\Accounting.Shared.csproj.CoreCompileInputs.cache
+E:\AnonymsLamda\AccountingSystem\Accounting.Shared\obj\Debug\net9.0\Accounting.Shared.dll
+E:\AnonymsLamda\AccountingSystem\Accounting.Shared\obj\Debug\net9.0\refint\Accounting.Shared.dll
+E:\AnonymsLamda\AccountingSystem\Accounting.Shared\obj\Debug\net9.0\Accounting.Shared.pdb
+E:\AnonymsLamda\AccountingSystem\Accounting.Shared\obj\Debug\net9.0\ref\Accounting.Shared.dll

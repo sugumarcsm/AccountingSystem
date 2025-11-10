@@ -3,20 +3,100 @@
   "WorkspaceRootPath": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\helpers\\authorizerolesattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\helpers\\authorizerolesattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\accounting.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\accounting.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\services\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\services\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\services\\implementations\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\services\\implementations\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\services\\interfaces\\iinvoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\services\\interfaces\\iinvoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\ledger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\ledger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\services\\implementations\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\services\\implementations\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\services\\interfaces\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\services\\interfaces\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\accounting.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\accounting.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\vendor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\vendor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\seed\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\seed\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\accounting.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\accounting.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\repositories\\implementations\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\repositories\\implementations\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\repositories\\implementations\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,76 +107,56 @@
       "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\repositories\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\repositories\\implementations\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\repositories\\implementations\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\accounting.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\accounting.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\migrations\\20251107115028_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\migrations\\20251107115028_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB59D9D5-7F3A-4B3D-A3BD-5CF926FAA1F5}|Accounting.Shared\\Accounting.Shared.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB59D9D5-7F3A-4B3D-A3BD-5CF926FAA1F5}|Accounting.Shared\\Accounting.Shared.csproj|solutionrelative:accounting.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\accounting.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\accounting.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\ledger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\ledger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4DEEDA3-6D03-4722-A314-C11EA035F7B9}|Accounting.UI\\Accounting.UI.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.ui\\accounting.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{F4DEEDA3-6D03-4722-A314-C11EA035F7B9}|Accounting.UI\\Accounting.UI.csproj|solutionrelative:accounting.ui\\accounting.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|solutionrelative:accounting.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.infrastructure\\migrations\\20251107115028_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C43506-0D96-4ECF-AC12-02B8F709848A}|Accounting.Infrastructure\\Accounting.Infrastructure.csproj|solutionrelative:accounting.infrastructure\\migrations\\20251107115028_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB59D9D5-7F3A-4B3D-A3BD-5CF926FAA1F5}|Accounting.Shared\\Accounting.Shared.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB59D9D5-7F3A-4B3D-A3BD-5CF926FAA1F5}|Accounting.Shared\\Accounting.Shared.csproj|solutionrelative:accounting.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F209B4C8-21DA-406C-81B9-3891566AFEED}|Accounting.Core\\Accounting.Core.csproj|solutionrelative:accounting.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4DEEDA3-6D03-4722-A314-C11EA035F7B9}|Accounting.UI\\Accounting.UI.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.ui\\accounting.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F4DEEDA3-6D03-4722-A314-C11EA035F7B9}|Accounting.UI\\Accounting.UI.csproj|solutionrelative:accounting.ui\\accounting.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B48710D6-D76F-4FCE-B4F2-1C49A1D3FD40}|Accounting.API\\Accounting.API.csproj|e:\\anonymslamda\\accountingsystemadit\\accountingsystem\\accounting.api\\accounting.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
@@ -122,7 +182,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -130,94 +190,88 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "BaseService.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Services\\BaseService.cs",
-              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Services\\BaseService.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Services\\BaseService.cs",
-              "RelativeToolTip": "Accounting.Infrastructure\\Services\\BaseService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T12:08:33.735Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "UnitOfWork.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Implementations\\UnitOfWork.cs",
-              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Repositories\\Implementations\\UnitOfWork.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Implementations\\UnitOfWork.cs",
-              "RelativeToolTip": "Accounting.Infrastructure\\Repositories\\Implementations\\UnitOfWork.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T12:06:31.609Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IUnitOfWork.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Interfaces\\IUnitOfWork.cs",
-              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Repositories\\Interfaces\\IUnitOfWork.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Interfaces\\IUnitOfWork.cs",
-              "RelativeToolTip": "Accounting.Infrastructure\\Repositories\\Interfaces\\IUnitOfWork.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T12:05:57.528Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "GenericRepository.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Implementations\\GenericRepository.cs",
-              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Repositories\\Implementations\\GenericRepository.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Implementations\\GenericRepository.cs",
-              "RelativeToolTip": "Accounting.Infrastructure\\Repositories\\Implementations\\GenericRepository.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAA1wAoAAAAkAAAAAAAAAA==",
+              "Title": "AuthorizeRolesAttribute.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Helpers\\AuthorizeRolesAttribute.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Helpers\\AuthorizeRolesAttribute.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Helpers\\AuthorizeRolesAttribute.cs",
+              "RelativeToolTip": "Accounting.API\\Helpers\\AuthorizeRolesAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T12:05:13.333Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T12:29:18.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Accounting.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:30:16.497Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "InvoiceController.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Controllers\\InvoiceController.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Controllers\\InvoiceController.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Controllers\\InvoiceController.cs",
+              "RelativeToolTip": "Accounting.API\\Controllers\\InvoiceController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:05:36.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Controllers\\RoleController.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "Accounting.API\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:02:38.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Accounting.Core.csproj",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
+              "RelativeDocumentMoniker": "Accounting.Core\\Accounting.Core.csproj",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
+              "RelativeToolTip": "Accounting.Core\\Accounting.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T11:19:01.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Program.cs",
               "RelativeDocumentMoniker": "Accounting.API\\Program.cs",
               "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Program.cs",
               "RelativeToolTip": "Accounting.API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T11:37:07.232Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Accounting.Infrastructure",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
-              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
-              "RelativeToolTip": "Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-07T11:29:34.709Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T11:37:07.232Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "IGenericRepository.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Interfaces\\IGenericRepository.cs",
-              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Repositories\\Interfaces\\IGenericRepository.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Interfaces\\IGenericRepository.cs",
-              "RelativeToolTip": "Accounting.Infrastructure\\Repositories\\Interfaces\\IGenericRepository.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Title": "Class.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Class.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Services\\Class.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Class.cs",
+              "RelativeToolTip": "Accounting.API\\Services\\Class.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAwDAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T12:04:04.383Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-08T04:46:04.073Z"
             },
             {
               "$type": "Document",
@@ -227,27 +281,145 @@
               "RelativeDocumentMoniker": "Accounting.API\\appsettings.json",
               "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\appsettings.json",
               "RelativeToolTip": "Accounting.API\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABIAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-07T11:52:36.214Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "20251107115028_InitialCreate.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Migrations\\20251107115028_InitialCreate.cs",
-              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Migrations\\20251107115028_InitialCreate.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Migrations\\20251107115028_InitialCreate.cs",
-              "RelativeToolTip": "Accounting.Infrastructure\\Migrations\\20251107115028_InitialCreate.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T11:50:30.314Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T11:52:36.214Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "InvoiceService.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Implementations\\InvoiceService.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Services\\Implementations\\InvoiceService.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Implementations\\InvoiceService.cs",
+              "RelativeToolTip": "Accounting.API\\Services\\Implementations\\InvoiceService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:06:16.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IInvoiceService.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Interfaces\\IInvoiceService.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Services\\Interfaces\\IInvoiceService.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Interfaces\\IInvoiceService.cs",
+              "RelativeToolTip": "Accounting.API\\Services\\Interfaces\\IInvoiceService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T05:06:03.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InvoiceItem.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\InvoiceItem.cs",
+              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\InvoiceItem.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\InvoiceItem.cs",
+              "RelativeToolTip": "Accounting.Core\\Entities\\InvoiceItem.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:21:11.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Ledger.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Ledger.cs",
+              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Ledger.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Ledger.cs",
+              "RelativeToolTip": "Accounting.Core\\Entities\\Ledger.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:22:03.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Controllers\\UserController.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Accounting.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:01:59.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Implementations\\UserService.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Services\\Implementations\\UserService.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Implementations\\UserService.cs",
+              "RelativeToolTip": "Accounting.API\\Services\\Implementations\\UserService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:00:27.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Implementations\\RoleService.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Services\\Implementations\\RoleService.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Implementations\\RoleService.cs",
+              "RelativeToolTip": "Accounting.API\\Services\\Implementations\\RoleService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwAQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T18:59:30.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IRoleService.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Interfaces\\IRoleService.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Services\\Interfaces\\IRoleService.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Interfaces\\IRoleService.cs",
+              "RelativeToolTip": "Accounting.API\\Services\\Interfaces\\IRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T18:56:09.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Accounting.API\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Accounting.API\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T18:56:49.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Seed\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Seed\\DataSeeder.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Seed\\DataSeeder.cs",
+              "RelativeToolTip": "Accounting.Infrastructure\\Seed\\DataSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T18:01:41.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Vendor.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Vendor.cs",
+              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Vendor.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Vendor.cs",
+              "RelativeToolTip": "Accounting.Core\\Entities\\Vendor.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T17:10:34.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "Accounting.API.csproj",
               "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Accounting.API.csproj",
               "RelativeDocumentMoniker": "Accounting.API\\Accounting.API.csproj",
@@ -255,25 +427,203 @@
               "RelativeToolTip": "Accounting.API\\Accounting.API.csproj",
               "ViewState": "AgIAABMAAAAAAAAAAAAAABgAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-07T09:44:36.038Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T09:44:36.038Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 20,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Accounting.Infrastructure\\Data\\AppDbContext.cs",
               "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Data\\AppDbContext.cs",
               "RelativeToolTip": "Accounting.Infrastructure\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA+wBcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwCwAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T11:07:26.955Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T11:07:26.955Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\User.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\User.cs",
+              "RelativeToolTip": "Accounting.Core\\Entities\\User.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:36:04.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Role.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Role.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Role.cs",
+              "RelativeToolTip": "Accounting.Core\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T17:16:50.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Implementations\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Repositories\\Implementations\\UnitOfWork.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Implementations\\UnitOfWork.cs",
+              "RelativeToolTip": "Accounting.Infrastructure\\Repositories\\Implementations\\UnitOfWork.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:06:31.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "Accounting.Infrastructure\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T17:47:53.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Implementations\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Repositories\\Implementations\\GenericRepository.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Implementations\\GenericRepository.cs",
+              "RelativeToolTip": "Accounting.Infrastructure\\Repositories\\Implementations\\GenericRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:05:13.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Accounting.Infrastructure.csproj",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
+              "RelativeToolTip": "Accounting.Infrastructure\\Accounting.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T11:29:34.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "Accounting.Infrastructure\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T17:47:55.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Services\\BaseService.cs",
+              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Services\\BaseService.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Services\\BaseService.cs",
+              "RelativeToolTip": "Accounting.Infrastructure\\Services\\BaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:08:33.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Product.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Product.cs",
+              "RelativeToolTip": "Accounting.Core\\Entities\\Product.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:19:20.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\AuditLog.cs",
+              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\AuditLog.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\AuditLog.cs",
+              "RelativeToolTip": "Accounting.Core\\Entities\\AuditLog.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:22:40.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Payment.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Payment.cs",
+              "RelativeToolTip": "Accounting.Core\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:21:38.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Company.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Company.cs",
+              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Company.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Company.cs",
+              "RelativeToolTip": "Accounting.Core\\Entities\\Company.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T17:09:01.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Customer.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Customer.cs",
+              "RelativeToolTip": "Accounting.Core\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:36:44.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Accounting.API\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Accounting.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-07T09:59:00.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20251107115028_InitialCreate.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Migrations\\20251107115028_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Accounting.Infrastructure\\Migrations\\20251107115028_InitialCreate.cs",
+              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Migrations\\20251107115028_InitialCreate.cs",
+              "RelativeToolTip": "Accounting.Infrastructure\\Migrations\\20251107115028_InitialCreate.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:50:30.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
               "Title": "Class1.cs",
               "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Shared\\Class1.cs",
               "RelativeDocumentMoniker": "Accounting.Shared\\Class1.cs",
@@ -281,129 +631,11 @@
               "RelativeToolTip": "Accounting.Shared\\Class1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T09:42:09.646Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T09:42:09.646Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "User.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\User.cs",
-              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\User.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\User.cs",
-              "RelativeToolTip": "Accounting.Core\\Entities\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T11:36:04.681Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Customer.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Customer.cs",
-              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Customer.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Customer.cs",
-              "RelativeToolTip": "Accounting.Core\\Entities\\Customer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T11:36:44.685Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Ledger.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Ledger.cs",
-              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Ledger.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Ledger.cs",
-              "RelativeToolTip": "Accounting.Core\\Entities\\Ledger.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAA1wA4AAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T11:22:03.179Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "InvoiceItem.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\InvoiceItem.cs",
-              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\InvoiceItem.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\InvoiceItem.cs",
-              "RelativeToolTip": "Accounting.Core\\Entities\\InvoiceItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T11:21:11.762Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Invoice.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Invoice.cs",
-              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Invoice.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Invoice.cs",
-              "RelativeToolTip": "Accounting.Core\\Entities\\Invoice.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T11:20:49.236Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "Payment.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Payment.cs",
-              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Payment.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Payment.cs",
-              "RelativeToolTip": "Accounting.Core\\Entities\\Payment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T11:21:38.966Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Accounting.Core",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
-              "RelativeDocumentMoniker": "Accounting.Core\\Accounting.Core.csproj",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Accounting.Core.csproj",
-              "RelativeToolTip": "Accounting.Core\\Accounting.Core.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-07T11:19:01.209Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "AuditLog.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\AuditLog.cs",
-              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\AuditLog.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\AuditLog.cs",
-              "RelativeToolTip": "Accounting.Core\\Entities\\AuditLog.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T11:22:40.319Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Product.cs",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Product.cs",
-              "RelativeDocumentMoniker": "Accounting.Core\\Entities\\Product.cs",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Entities\\Product.cs",
-              "RelativeToolTip": "Accounting.Core\\Entities\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T11:19:20.15Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 37,
               "Title": "Class1.cs",
               "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Core\\Class1.cs",
               "RelativeDocumentMoniker": "Accounting.Core\\Class1.cs",
@@ -411,12 +643,11 @@
               "RelativeToolTip": "Accounting.Core\\Class1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T09:40:23.588Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T09:40:23.588Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 38,
               "Title": "Accounting.UI.csproj",
               "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.UI\\Accounting.UI.csproj",
               "RelativeDocumentMoniker": "Accounting.UI\\Accounting.UI.csproj",
@@ -424,37 +655,22 @@
               "RelativeToolTip": "Accounting.UI\\Accounting.UI.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-07T10:07:23.305Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T10:07:23.305Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Accounting.API\\Properties\\launchSettings.json",
-              "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Accounting.API\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAiwBAAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-07T09:59:00.84Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 39,
               "Title": "Accounting.API",
               "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Accounting.API.csproj",
               "RelativeDocumentMoniker": "Accounting.API\\Accounting.API.csproj",
               "ToolTip": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\Accounting.API.csproj",
               "RelativeToolTip": "Accounting.API\\Accounting.API.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-07T09:58:55.555Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T09:58:55.555Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 40,
               "Title": "WeatherForecast.cs",
               "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.API\\WeatherForecast.cs",
               "RelativeDocumentMoniker": "Accounting.API\\WeatherForecast.cs",
@@ -462,12 +678,11 @@
               "RelativeToolTip": "Accounting.API\\WeatherForecast.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T09:58:04.016Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T09:58:04.016Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 41,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.UI\\Program.cs",
               "RelativeDocumentMoniker": "Accounting.UI\\Program.cs",
@@ -475,12 +690,11 @@
               "RelativeToolTip": "Accounting.UI\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T09:53:31.779Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T09:53:31.779Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 42,
               "Title": "Class1.cs",
               "DocumentMoniker": "E:\\AnonymsLamda\\AccountingSystemAdit\\AccountingSystem\\Accounting.Infrastructure\\Class1.cs",
               "RelativeDocumentMoniker": "Accounting.Infrastructure\\Class1.cs",
@@ -488,8 +702,7 @@
               "RelativeToolTip": "Accounting.Infrastructure\\Class1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T09:41:54.378Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T09:41:54.378Z"
             }
           ]
         }
